@@ -1,0 +1,75 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Alex",
+      "sirname": "Morgan",
+      "photo_url": "img/seller-1.svg",
+      "balance": 1500
+    },
+    {
+      "id": 2,
+      "name": "Max",
+      "sirname": "Taylor",
+      "photo_url": "img/seller-2.svg",
+      "balance": 5790
+    },
+    {
+      "id": 3,
+      "name": "Daniel",
+      "sirname": "Reed",
+      "photo_url": "img/seller-3.svg",
+      "balance": 0
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "LED display",
+      "description": "16 × 2 character display, powered by 5 V DC.",
+      "price": 92,
+      "author_id": 1,
+      "photo_url": "img/product-1.svg"
+    },
+    {
+      "id": 2,
+      "name": "Arduino UNO",
+      "description": "New Arduino UNO development board.",
+      "price": 180,
+      "author_id": 3,
+      "photo_url": "img/product-2.svg"
+    },
+    {
+      "id": 3,
+      "name": "ESP8266 5V",
+      "description": "Wireless relay using the AI-Thinker ESP-01S Wi-Fi module.",
+      "price": 300,
+      "author_id": 2,
+      "photo_url": "img/product-3.svg"
+    },
+    {
+      "id": 4,
+      "name": "RGB",
+      "description": "RGB lighting module for color projects.",
+      "price": 92,
+      "author_id": 1,
+      "photo_url": "img/product-4.svg"
+    },
+    {
+      "id": 5,
+      "name": "Resistor 10k Ohm",
+      "description": "10 kΩ resistor for electronic circuits.",
+      "price": 180,
+      "author_id": 3,
+      "photo_url": "img/product-5.svg"
+    },
+    {
+      "id": 6,
+      "name": "7-Segment Display",
+      "description": "Seven-segment numeric display.",
+      "price": 300,
+      "author_id": 2,
+      "photo_url": "img/product-6.svg"
+    }
+  ]
+}
