@@ -3,10 +3,10 @@ const API = 'https://my-json-server.typicode.com/' + repo;
 const RAW_DB = 'https://raw.githubusercontent.com/' + repo + '/HEAD/db.json';
 const source = document.querySelector('#source');
 const productsGrid = document.querySelector('#products');
-const price = n => '$' + Number(n).toLocaleString('en-US', {maximumFractionDigits: 2});
+const price = n => Number(n).toLocaleString('uk-UA', {maximumFractionDigits: 2}) + ' ₴';
 let rawPromise;
 let cart = {};
-try { cart = JSON.parse(localStorage.getItem('robocode-cart') || '{}') || {}; } catch {}
+try { cart = JSON.parse(localStorage.getItem('robocode-cart-uah-v1') || '{}') || {}; } catch {}
 async function getJSON(url) {
   const controller = new AbortController();
   const timeout = setTimeout(() => controller.abort(), 2500);
@@ -90,7 +90,7 @@ function renderProducts(products) {
   }
 }
 function saveCart() {
-  try { localStorage.setItem('robocode-cart', JSON.stringify(cart)); } catch {}
+  try { localStorage.setItem('robocode-cart-uah-v1', JSON.stringify(cart)); } catch {}
   renderCart();
 }
 function renderCart() {
