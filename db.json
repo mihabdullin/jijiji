@@ -27,7 +27,7 @@
       "id": 1,
       "name": "LED display",
       "description": "16 × 2 character display, powered by 5 V DC.",
-      "price": 145,
+      "price": 3.49,
       "author_id": 1,
       "photo_url": "img/product-1.svg"
     },
@@ -35,7 +35,7 @@
       "id": 2,
       "name": "Arduino UNO",
       "description": "New Arduino UNO development board.",
-      "price": 320,
+      "price": 7.99,
       "author_id": 3,
       "photo_url": "img/product-2.svg"
     },
@@ -43,7 +43,7 @@
       "id": 3,
       "name": "ESP8266 5V",
       "description": "Wireless relay using the AI-Thinker ESP-01S Wi-Fi module.",
-      "price": 150,
+      "price": 3.99,
       "author_id": 2,
       "photo_url": "img/product-3.svg"
     },
@@ -51,7 +51,7 @@
       "id": 4,
       "name": "RGB",
       "description": "RGB lighting module for color projects.",
-      "price": 35,
+      "price": 0.99,
       "author_id": 1,
       "photo_url": "img/product-4.svg"
     },
@@ -59,7 +59,7 @@
       "id": 5,
       "name": "Resistor 10k Ohm",
       "description": "10 kΩ resistor for electronic circuits.",
-      "price": 3,
+      "price": 0.1,
       "author_id": 3,
       "photo_url": "img/product-5.svg"
     },
@@ -67,7 +67,7 @@
       "id": 6,
       "name": "7-Segment Display",
       "description": "Seven-segment numeric display.",
-      "price": 45,
+      "price": 1.19,
       "author_id": 2,
       "photo_url": "img/product-6.svg"
     }
